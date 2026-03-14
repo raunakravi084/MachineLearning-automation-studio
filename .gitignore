@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment / secrets
+.env
+.env.*
+*.env
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Testing / caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Streamlit / logs
+.streamlit/secrets.toml
+*.log
+
+# Project-generated artifacts
+data/*
+!data/.gitkeep
+
+models/*
+!models/.gitkeep
+
+reports/*
+!reports/.gitkeep
+
+# Ignore trained/exported model files and generated reports
+*.pkl
+*.joblib
+*.html
+*_cm.png
+*_pred.png
+
+# DVC / storage artifacts if not meant for GitHub
+dvc_storage/
+
+# Local config overrides
+config/*.local.yaml
