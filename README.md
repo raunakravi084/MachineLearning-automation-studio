@@ -1,4 +1,4 @@
-# 🤖 ML Automation Studio
+# 🤖 FastAPI + Streamlit AutoML platform
 
 <div align="center">
 
